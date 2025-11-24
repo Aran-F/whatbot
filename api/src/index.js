@@ -13,8 +13,8 @@ export default {
 			return new Response('Unauthorized', { status: 401 });
 		}
 
-		// --- YOUR ROLE LIST (static for now) ---
-		// Later we can move this to KV/D1, but static is perfect to start.
+		// --- ROLE LIST (static for now) ---
+		// Later we can move this to KV/D1
 		const roles = [
 			{
 				key: 'new_player',
